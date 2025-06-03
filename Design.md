@@ -28,7 +28,7 @@ css vars
 
 
 Background 
-Color #a1c181
+Color #f7fcfc
 Text #233d4d
 
-![image](https://github.com/user-attachments/assets/18072cd3-c890-4038-bc91-2f0080ea9055)
+![image](https://github.com/user-attachments/assets/a925bf8a-a226-4a1f-96f9-7d5f88132e2d)
